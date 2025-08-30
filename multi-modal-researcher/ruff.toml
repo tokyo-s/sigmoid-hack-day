@@ -1,0 +1,14 @@
+line-length = 120
+target-version = "py39"
+exclude = [
+    ".tox",
+    ".venv",
+    "build",
+    "dist",
+    ".git",
+    "__pycache__",
+]
+
+[lint]
+select = ["E", "W", "F"]
+ignore = ["D100", "D205", "D415", "E402", "E203", "E501"]
